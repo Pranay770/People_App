@@ -35,8 +35,6 @@ const LoginScreen = () => {
     emailRef.current?.clear();
   };
 
-  
-
   const clearPassword = () => {
     setPassword("");
     passwordRef.current?.clear();
